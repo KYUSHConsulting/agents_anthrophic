@@ -361,11 +361,11 @@ User: "Implement Kubernetes deployment with Helm"
 → Result: Production-grade K8s manifests with Helm charts
 ```
 
-See [Agent Skills](./agent-skills.md) for details on the 47 specialized skills.
+See [Agent Skills](./agent-skills.md) for details on the 49 specialized skills.
 
 ## See Also
 
 - [Agent Skills](./agent-skills.md) - Specialized knowledge packages
 - [Agent Reference](./agents.md) - Complete agent catalog
-- [Plugin Reference](./plugins.md) - All 63 plugins
+- [Plugin Reference](./plugins.md) - All 64 plugins
 - [Architecture](./architecture.md) - Design principles

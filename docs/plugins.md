@@ -1,6 +1,6 @@
 # Complete Plugin Reference
 
-Browse all **63 focused, single-purpose plugins** organized by category.
+Browse all **64 focused, single-purpose plugins** organized by category.
 
 ## Quick Start - Essential Plugins
 
@@ -173,12 +173,13 @@ Next.js, React + Vite, and Node.js project setup with pnpm and TypeScript best p
 | **context-management** | Context persistence and restoration | `/plugin install context-management` |
 | **machine-learning-ops** | ML training pipelines and MLOps | `/plugin install machine-learning-ops` |
 
-### 📊 Data (2 plugins)
+### 📊 Data (3 plugins)
 
 | Plugin | Description | Install |
 |--------|-------------|---------|
 | **data-engineering** | ETL pipelines and data warehouses | `/plugin install data-engineering` |
 | **data-validation-suite** | Schema validation and data quality | `/plugin install data-validation-suite` |
+| **google-cloud-bigquery** | BigQuery schema design, query/cost optimization, and streaming ingestion | `/plugin install google-cloud-bigquery` |
 
 ### 🗄️ Database (2 plugins)
 
@@ -328,7 +329,7 @@ plugins/python-development/
 /plugin marketplace add wshobson/agents
 ```
 
-This makes all 63 plugins available for installation, but **does not load any agents or tools** into your context.
+This makes all 64 plugins available for installation, but **does not load any agents or tools** into your context.
 
 ### Step 2: Install Specific Plugins
 

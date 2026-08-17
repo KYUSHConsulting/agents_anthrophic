@@ -1,6 +1,6 @@
 # Agent Skills
 
-Agent Skills are modular packages that extend Claude's capabilities with specialized domain knowledge, following Anthropic's [Agent Skills Specification](https://github.com/anthropics/skills/blob/main/agent_skills_spec.md). This plugin ecosystem includes **47 specialized skills** across 14 plugins, enabling progressive disclosure and efficient token usage.
+Agent Skills are modular packages that extend Claude's capabilities with specialized domain knowledge, following Anthropic's [Agent Skills Specification](https://github.com/anthropics/skills/blob/main/agent_skills_spec.md). This plugin ecosystem includes **49 specialized skills** across 15 plugins, enabling progressive disclosure and efficient token usage.
 
 ## Overview
 
@@ -128,6 +128,13 @@ Skills provide Claude with deep expertise in specific domains without loading ev
 | Skill | Description |
 |-------|-------------|
 | **sast-configuration** | Configure Static Application Security Testing tools for vulnerability detection |
+
+### Google Cloud BigQuery (2 skills)
+
+| Skill | Description |
+|-------|-------------|
+| **bigquery-query-optimization** | Optimize BigQuery SQL for lower bytes scanned and slot time via partitioning/clustering-aware design, join strategy, and approximate aggregation |
+| **bigquery-cost-governance** | Govern BigQuery spend through pricing-model selection, cost attribution, budget alerts, and storage lifecycle policies |
 
 ## How Skills Work
 

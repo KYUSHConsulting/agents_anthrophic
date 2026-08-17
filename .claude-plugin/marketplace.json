@@ -1917,6 +1917,40 @@
       "agents": [
         "./agents/arm-cortex-expert.md"
       ]
+    },
+    {
+      "name": "google-cloud-bigquery",
+      "source": "./plugins/google-cloud-bigquery",
+      "description": "BigQuery data warehouse design, query and slot cost optimization, partitioning/clustering strategy, streaming and batch ingestion, and BigQuery ML",
+      "version": "1.0.0",
+      "author": {
+        "name": "Seth Hobson",
+        "url": "https://github.com/wshobson"
+      },
+      "homepage": "https://github.com/wshobson/agents",
+      "repository": "https://github.com/wshobson/agents",
+      "license": "MIT",
+      "keywords": [
+        "bigquery",
+        "gcp",
+        "data-warehouse",
+        "sql-optimization",
+        "cost-optimization",
+        "streaming-ingestion",
+        "bigquery-ml"
+      ],
+      "category": "data",
+      "strict": false,
+      "commands": [
+        "./commands/bigquery-optimize.md"
+      ],
+      "agents": [
+        "./agents/bigquery-architect.md"
+      ],
+      "skills": [
+        "./skills/bigquery-query-optimization",
+        "./skills/bigquery-cost-governance"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Agent Reference
 
-Complete reference for all **85 specialized AI agents** organized by category with model assignments.
+Complete reference for all **86 specialized AI agents** organized by category with model assignments.
 
 ## Agent Categories
 
@@ -131,6 +131,7 @@ Complete reference for all **85 specialized AI agents** organized by category wi
 |-------|-------|-------------|
 | [data-scientist](../plugins/machine-learning-ops/agents/data-scientist.md) | opus | Data analysis, SQL queries, BigQuery operations |
 | [data-engineer](../plugins/data-engineering/agents/data-engineer.md) | sonnet | ETL pipelines, data warehouses, streaming architectures |
+| [bigquery-architect](../plugins/google-cloud-bigquery/agents/bigquery-architect.md) | sonnet | BigQuery schema design, query/cost optimization, streaming ingestion, BigQuery ML |
 
 #### Machine Learning & AI
 
@@ -210,7 +211,7 @@ Agents are assigned to specific Claude models based on task complexity and compu
 | Model | Agent Count | Use Case |
 |-------|-------------|----------|
 | Haiku | 47 | Fast execution tasks: testing, documentation, ops, database optimization, business |
-| Sonnet | 97 | Complex reasoning, architecture, language expertise, orchestration, security |
+| Sonnet | 98 | Complex reasoning, architecture, language expertise, orchestration, security |
 
 ### Model Selection Criteria
 
